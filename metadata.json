@@ -1,0 +1,6 @@
+{
+  "name": "AVATARYA",
+  "description": "A premium, futuristic AI-powered Career Evolution Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
